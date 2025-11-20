@@ -1,0 +1,115 @@
+:root {
+  --red: #e53935;
+  --red-100: #fdecea;
+  --orange: #ff8f00;
+  --orange-100: #fff3e0;
+  --blue: #1565c0;
+  --blue-600: #1e88e5;
+  --blue-50: #eff6ff;
+  --white: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --shadow: 0 8px 20px rgba(21, 101, 192, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: linear-gradient(180deg, var(--blue-50), var(--white));
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  color: var(--blue);
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+h2 {
+  margin: 24px 0 12px;
+  color: var(--text);
+}
+
+.section {
+  background: var(--white);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  padding: 18px;
+  margin: 18px 0;
+  border-top: 4px solid var(--orange);
+}
+
+input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  outline: none;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+input:focus {
+  border-color: var(--blue-600);
+  box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.2);
+}
+
+button {
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: var(--blue);
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, transform 120ms ease, box-shadow 160ms ease;
+  box-shadow: 0 6px 14px rgba(21, 101, 192, 0.15);
+}
+
+button:hover { background: var(--blue-600); }
+button:active { transform: translateY(1px); }
+
+ul { list-style: none; padding: 0; margin: 0; }
+li {
+  padding: 10px 12px;
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  background: #fafafa;
+}
+
+.error {
+  color: var(--red);
+  background: var(--red-100);
+  border: 1px solid #f5c2c0;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+/* utilities */
+.text-red { color: var(--red); }
+.text-orange { color: var(--orange); }
+.text-blue { color: var(--blue); }
+.bg-white { background: var(--white); }
+.bg-blue { background: var(--blue); color: var(--white); }
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: var(--orange-100);
+  color: var(--orange);
+}
